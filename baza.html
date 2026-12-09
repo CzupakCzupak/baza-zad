@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL · Baza pytań z odpowiedziami</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="baza.css">
+  <script defer src="pytania.js"></script>
+  <script defer src="baza.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">&gt;_</span> SQL / Oracle</div>
+      <div class="top-actions"><a class="quiet-link" href="index.html">Wróć do quizu</a></div>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>Baza pytań</h1>
+      <p><span id="count"></span> Poprawne odpowiedzi są zaznaczone.</p>
+    </div>
+    <div class="bank-tools">
+      <label class="sr-only" for="q">Szukaj</label>
+      <input id="q" type="search" placeholder="Szukaj w pytaniach i odpowiedziach..." autocomplete="off">
+      <label class="bank-check"><input id="only-answers" type="checkbox"> Pokaż tylko poprawne odpowiedzi</label>
+    </div>
+    <div id="list" class="bank-list"></div>
+    <p id="none" class="bank-none" hidden>Brak wyników.</p>
+  </main>
+</body>
+</html>
